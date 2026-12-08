@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Más clientes, Llavaneres</title>
+<meta name="claude:search" content="Página de presentación sencilla de dos jóvenes de Sant Andreu de Llavaneres que ayudan a negocios locales a conseguir más clientes. Explica con letra grande cuatro servicios (tarjeta de reseñas de Google, página web con SEO y GEO, de 12 a 16 vídeos y posts al mes para redes y automatizaciones) con precio desde, cómo se trabaja y cómo contactar. Estilo folleto de comercio de barrio en blanco y negro con naranja, con la ilustración de una tienda y un móvil con estrellas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, cercano y claro: para dueños mayores con poco tiempo
+   IDEA el folleto de un comercio de barrio: letra grande, pocas palabras, un teléfono bien visible
+   PICTURE una tienda de pueblo con su toldo y, delante, un móvil con estrellas y un vídeo
+   COLOUR blanco, azul mar del Maresme dominante, coral como acento, tinta casi negra
+   TYPE Atkinson Hyperlegible (pensada para leer sin esfuerzo), grande en todo
+   LAYOUT portátil: título y botones a la izquierda, ilustración a la derecha; móvil: título, dibujo, botones */
+:root{color-scheme:light;--bg:#f8f6f1;--ink:#12172b;--soft:#555a66;--sea:#12172b;--sea2:#efece5;--coral:#e8552a;--line:#e3dfd6;--card:#ffffff}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+html,body{background:#f8f6f1}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:14px;font:700 20px/1 inherit;font-family:inherit;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn.main{background:var(--coral);color:#fff}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.blank{display:inline-block;padding:0 10px;border:2px dashed currentColor;border-radius:8px;opacity:.8;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--bg);color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,60px)}
+.hero p.lead{font-size:clamp(20px,2vw,23px);margin-top:20px;max-width:30em;color:var(--soft)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero .note{margin-top:28px;display:inline-block;padding:16px 22px;border-radius:16px;background:#fff0e8;border:2px solid #e8552a;font-size:clamp(22px,2.4vw,27px);line-height:1.3;color:var(--ink)}
+.hero .note b{color:var(--ink)}
+.free{display:inline-block;background:#1b2a4e;color:#fff;font-weight:700;font-size:.78em;padding:2px 10px;border-radius:8px;vertical-align:.12em}
+.scene{width:100%;height:auto;display:block;border-radius:26px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{max-width:440px;margin:4px auto 0}.hero .ctas{order:3}}
+</style>
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Tu negocio de siempre, ahora también en internet.</h1>
+      <p class="lead">Web, redes sociales, opiniones en Google y <strong class="auto">respuestas automáticas a tus clientes</strong>. Nosotros nos encargamos de todo, sin quitarte tiempo.</p>
+      <p class="note"><b>Visita de 15 minutos,</b> <span class="free">GRATIS</span> y sin compromiso.</p>
+    </div>
+    <svg class="scene" viewBox="0 0 520 440" role="img" aria-label="Dibujo de una tienda de pueblo y, delante, un móvil con cinco estrellas">
+      <defs>
+        <pattern id="awn" width="52" height="60" patternUnits="userSpaceOnUse"><rect width="26" height="60" fill="#ffffff"/><rect x="26" width="26" height="60" fill="#e8552a"/></pattern>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f2"/><stop offset="1" stop-color="#e6e4de"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f5"/><stop offset="1" stop-color="#c7d0d8"/></linearGradient>
+      </defs>
+      <rect width="520" height="440" fill="url(#sky)"/>
+      <path d="M0 330 Q130 300 260 318 T520 306 V440 H0Z" fill="#d9d6ce"/>
+      <ellipse cx="230" cy="402" rx="200" ry="16" fill="#c9c5bb"/>
+      <rect x="62" y="96" width="330" height="300" rx="6" fill="#f7f1e6"/>
+      <rect x="342" y="96" width="50" height="300" fill="#e7dcc8"/>
+      <rect x="86" y="70" width="282" height="40" rx="6" fill="#12172b"/>
+      <text x="227" y="97" text-anchor="middle" font-family="Atkinson Hyperlegible,sans-serif" font-weight="700" font-size="20" fill="#ffffff">LA TEVA BOTIGA</text>
+      <path d="M50 120 H404 L386 178 H68Z" fill="url(#awn)"/>
+      <path d="M68 178 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0 q14 13 28 0" fill="none" stroke="#e8552a" stroke-width="5" stroke-linecap="round"/>
+      <rect x="92" y="206" width="150" height="128" rx="6" fill="url(#glass)"/>
+      <path d="M92 206 l70 0 l-70 70z" fill="#ffffff" opacity=".35"/>
+      <rect x="92" y="318" width="150" height="16" fill="#c9b89a"/>
+      <circle cx="122" cy="306" r="16" fill="#2f8a4e"/><circle cx="140" cy="296" r="18" fill="#3aa35d"/><rect x="128" y="306" width="20" height="14" fill="#b4542f"/>
+      <circle cx="205" cy="300" r="20" fill="#e8552a"/><circle cx="196" cy="294" r="9" fill="#ff8a5c"/><rect x="194" y="312" width="22" height="8" fill="#b4542f"/>
+      <rect x="264" y="206" width="66" height="190" rx="6" fill="#12172b"/>
+      <rect x="274" y="218" width="46" height="70" rx="4" fill="url(#glass)"/>
+      <circle cx="318" cy="316" r="4" fill="#ffd166"/>
+      <rect x="270" y="236" width="54" height="22" rx="4" fill="#2f8a4e"/>
+      <text x="297" y="252" text-anchor="middle" font-family="Atkinson Hyperlegible,sans-serif" font-weight="700" font-size="13" fill="#ffffff">OBERT</text>
+      <g transform="translate(352 180) rotate(6)">
+        <rect x="6" y="10" width="134" height="232" rx="22" fill="#0b1026" opacity=".35"/>
+        <rect width="134" height="232" rx="22" fill="#12172b"/>
+        <rect x="8" y="10" width="118" height="212" rx="15" fill="#ffffff"/>
+        <rect x="16" y="22" width="102" height="72" rx="10" fill="#e8552a"/>
+        <circle cx="67" cy="58" r="18" fill="#ffffff"/>
+        <path d="M61 48 L77 58 L61 68Z" fill="#e8552a"/>
+        <text x="67" y="122" text-anchor="middle" font-family="Atkinson Hyperlegible,sans-serif" font-weight="700" font-size="30" fill="#12172b">4,9</text>
+        <g fill="#ffb400"><use href="#st" x="18" y="134"/><use href="#st" x="38" y="134"/><use href="#st" x="58" y="134"/><use href="#st" x="78" y="134"/><use href="#st" x="98" y="134"/></g>
+        <rect x="18" y="166" width="98" height="9" rx="4" fill="#d9def0"/>
+        <rect x="18" y="182" width="74" height="9" rx="4" fill="#d9def0"/>
+        <rect x="18" y="198" width="86" height="9" rx="4" fill="#d9def0"/>
+      </g>
+      <defs><path id="st" d="M9 0 L11.6 6 L18 6.6 L13.1 10.8 L14.6 17.2 L9 13.8 L3.4 17.2 L4.9 10.8 L0 6.6 L6.4 6Z"/></defs>
+      <g>
+        <rect x="380" y="98" width="128" height="52" rx="14" fill="#ffffff" stroke="#e4e2dc"/>
+        <path d="M400 150 l-6 16 l20 -16z" fill="#ffffff"/>
+        <text x="444" y="121" text-anchor="middle" font-family="Atkinson Hyperlegible,sans-serif" font-weight="700" font-size="14" fill="#12172b">Nueva opinión</text>
+        <g fill="#ffb400" transform="translate(398 128) scale(.8)"><use href="#st" x="0"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.how{background:var(--sea2)}
+.how h2{font-size:clamp(30px,3.6vw,42px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:s}
+.step{background:var(--card);border-radius:18px;padding:26px}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font-weight:700;font-size:22px}
+.step h3{font-size:24px;margin-top:16px}
+.step p{margin-top:8px;color:var(--soft)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <h2>Así de fácil</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Venimos a verte</h3><p>Pasamos 15 minutos por tu negocio, cuando te vaya bien.</p></div>
+      <div class="step"><div class="n">2</div><h3>Te traemos tu propuesta, gratis</h3><p>Estudiamos tu negocio y tu competencia, y te traemos una propuesta a tu medida.</p></div>
+      <div class="step"><div class="n">3</div><h3>Tú decides</h3><p>Si te convence, empezamos. Si no, no pagas nada.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pains{background:var(--bg)}
+.pains h2{font-size:clamp(30px,3.6vw,42px)}
+.plist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.pitem{background:var(--card);border-radius:18px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.pitem svg{flex:none;width:46px;height:46px}
+.pitem p{font-size:20px}
+.answer{margin-top:26px;font-size:clamp(22px,2.4vw,28px);font-weight:700;color:var(--sea)}
+@media(max-width:860px){.plist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pains">
+  <div class="wrap">
+    <h2>¿Te suena alguna de estas?</h2>
+    <div class="plist">
+      <div class="pitem"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="23" fill="var(--coral)"/><circle cx="23" cy="17" r="6" fill="#fff"/><path d="M12 34c2-7 20-7 22 0" fill="#fff"/></svg><p>Los clientes de siempre siguen viniendo, pero <b>entran pocos nuevos.</b></p></div>
+      <div class="pitem"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="23" fill="var(--coral)"/><circle cx="23" cy="23" r="11" fill="none" stroke="#fff" stroke-width="3"/><path d="M23 16v8l5 3" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><p><b>No tienes tiempo</b> para Instagram, la web ni nada de internet.</p></div>
+      <div class="pitem"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="23" fill="var(--coral)"/><circle cx="20" cy="20" r="8" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 26l7 7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><p>Cuando alguien te busca en Google, <b>casi no te encuentra</b> o ve pocas opiniones.</p></div>
+    </div>
+    <p class="answer">De todo eso nos encargamos nosotros.</p>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--sea2)}
+.svc h2{font-size:clamp(30px,3.6vw,42px)}
+.svc .intro{margin-top:12px;color:var(--soft);font-size:20px;max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;align-content:start;gap:14px;background:var(--card);box-shadow:0 1px 0 var(--line),0 12px 32px rgba(232,85,42,.13)}
+.card .ic{width:64px;height:64px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;font-size:17px;cursor:default;user-select:none;box-shadow:0 0 0 5px rgba(232,85,42,.16),0 6px 20px rgba(232,85,42,.45)}
+.card h3{font-size:clamp(25px,2.6vw,30px)}
+.card .what{font-size:20px}
+.facts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.facts li{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:10px;font-size:18px;padding-top:10px;border-top:1px solid var(--line)}
+.facts li>span:first-child{color:var(--soft)}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:6px}
+.price b{font-size:34px;color:var(--sea);white-space:nowrap}
+.price span{color:var(--soft);font-size:18px}
+.chip{display:inline-block;background:#1b2a4e;color:#ffffff!important;font-weight:700;font-size:15px;letter-spacing:.04em;padding:3px 10px;border-radius:8px;margin:2px 6px 4px 0}
+.keep{background:#eef0f6;border:2px solid #1b2a4e;border-radius:14px;padding:14px 16px;display:grid;gap:4px;font-size:17px}
+.keep b{font-size:19px;color:#1b2a4e}
+.extra{margin-top:-6px;color:var(--soft);font-size:16px}
+.demo{background:#fff0e8;border:2px solid #e8552a;border-radius:14px;padding:14px 16px;display:grid;gap:6px;font-size:17px}
+.demo b{font-size:19px}
+.hero .lead .auto{color:var(--ink);font-weight:700}
+.small{margin-top:20px;color:var(--soft);font-size:16px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.facts li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band svc" id="servicios">
+  <div class="wrap">
+    <h2>Lo que hacemos por tu negocio</h2>
+    <p class="intro">Cuatro cosas sencillas. Puedes empezar solo con una, y <b>sin permanencia</b>: lo dejas cuando quieras.</p>
+    <div class="grid">
+
+      <article class="card">
+        <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--sea2)"/><rect x="10" y="15" width="44" height="32" rx="5" fill="var(--sea)"/><rect x="14" y="22" width="20" height="5" rx="2" fill="#fff"/><rect x="14" y="31" width="30" height="4" rx="2" fill="#cfd9ff"/><rect x="38" y="38" width="12" height="5" rx="2" fill="var(--coral)"/><rect x="26" y="49" width="12" height="4" rx="2" fill="var(--sea)"/></svg>
+        <h3>Página web nueva o renovada</h3>
+        <p class="what">Diseñamos tu web a medida <b>después de estudiar tu negocio y tu competencia</b>: clara, bonita y que se ve bien en el móvil, con tu horario, tu teléfono y cómo llegar. <b>Nos encargamos de todo.</b></p>
+        <div class="demo"><b>Demo <span class="free">GRATIS</span> antes de pagar nada</b><span>Te enseñamos tu web a medida antes de cobrarte nada, para que sepas lo que vas a recibir.</span></div>
+        <ul class="facts">
+          <li><span>Lo que ganas</span><span>Salir entre los primeros en Google y que te llamen.</span></li>
+          <li><span>Tu tiempo</span><span>Una charla de 15 minutos.</span></li>
+          <li><span>Incluye</span><span><span class="chip">SEO</span> salir en Google<br><span class="chip">GEO</span> que ChatGPT te recomiende</span></li>
+        </ul>
+        <div class="keep"><b>Mantenimiento cada mes</b><span>Cambios, seguridad y mejoras, para que nunca se quede anticuada.</span></div>
+        <div class="price"><b>Desde 150 €</b><span>creación de la web</span></div>
+        <p class="extra">Aparte: dominio (anual) y mantenimiento (mensual, sin permanencia).</p>
+      </article>
+
+      <article class="card">
+        <div class="head"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--sea2)"/><rect x="20" y="9" width="24" height="46" rx="6" fill="var(--sea)"/><circle cx="32" cy="32" r="9" fill="#fff"/><path d="M29 27l8 5-8 5z" fill="var(--coral)"/></svg><span class="badge">Recomendado</span></div>
+        <h3>Vídeos y posts para Instagram y TikTok</h3>
+        <p class="what">3 o 4 publicaciones a la semana (12 a 16 al mes), <b>totalmente gestionadas por nosotros</b>. Antes de empezar, <b>estudiamos tu negocio, tu competencia y a tus clientes</b> para crear una estrategia a tu medida. Después preparamos el guion de cada vídeo, lo grabamos en tu negocio con micrófono, lo editamos y lo publicamos. Tú no te preocupas de nada.</p>
+        <div class="demo"><b>Vídeo de prueba <span class="free">GRATIS</span> antes de pagar nada</b><span>Grabamos y editamos un primer vídeo sin coste, para que veas el estilo y la calidad.</span></div>
+        <ul class="facts">
+          <li><span>Lo que ganas</span><span>Que más gente de la zona te conozca y venga.</span></li>
+          <li><span>Tu tiempo</span><span>Abrirnos la puerta 1 o 2 veces al mes.</span></li>
+        </ul>
+        <div class="price"><b>Desde 250 €</b><span>al mes, 12 a 16 publicaciones, sin permanencia</span></div>
+      </article>
+
+      <article class="card">
+        <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--sea2)"/><rect x="16" y="12" width="32" height="40" rx="5" fill="var(--sea)"/><g fill="#ffb400"><use href="#st" x="19" y="22" transform="scale(1)"/></g><path d="M23 40h18" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="28" r="6" fill="#ffb400"/></svg>
+        <h3>Tarjeta de opiniones de Google</h3>
+        <p class="what">Una tarjeta en tu mostrador. El cliente acerca el móvil y te deja su opinión en Google en unos segundos.</p>
+        <div class="demo"><b>Pruébala <span class="free">GRATIS</span> antes de comprarla</b><span>Te traemos una de muestra con tu negocio para que la pruebes con tu móvil.</span></div>
+        <ul class="facts">
+          <li><span>Lo que ganas</span><span>Más opiniones y más gente que te elige.</span></li>
+          <li><span>Tu tiempo</span><span>Ninguno: la dejas en el mostrador.</span></li>
+        </ul>
+        <div class="price"><b>Desde 20 €</b><span>pago único</span></div>
+      </article>
+
+      <article class="card">
+        <div class="head"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--sea2)"/><path d="M12 18a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H26l-10 9v-9h0a6 6 0 0 1-4-6z" fill="var(--sea)"/><circle cx="24" cy="27" r="3" fill="#fff"/><circle cx="32" cy="27" r="3" fill="#fff"/><circle cx="40" cy="27" r="3" fill="#fff"/></svg><span class="badge">Más pedido</span></div>
+        <h3>Automatizaciones que trabajan por ti</h3>
+        <p class="what">Un asistente que contesta solo en WhatsApp o en tu web (horario, precios, reservas), recuerda las citas a tus clientes y les pide su opinión. También de noche y en festivos.</p>
+        <div class="demo"><b>Demo <span class="free">GRATIS</span> antes de pagar nada</b><span>Te lo enseñamos funcionando con las preguntas de tu negocio.</span></div>
+        <ul class="facts">
+          <li><span>Lo que ganas</span><span>No perder clientes por no contestar a tiempo.</span></li>
+          <li><span>Tu tiempo</span><span>Contarnos cómo trabajas, una sola vez.</span></li>
+        </ul>
+        <div class="price"><b>Desde 100 €</b><span>pago único</span></div>
+      </article>
+
+    </div>
+    <p class="small">Precios orientativos. Te damos el precio exacto, por escrito, antes de empezar.</p>
+  </div>
+</section>
+
+<style>
+.cta{background:#fff0e8;color:var(--ink)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center}
+.cta h2{font-size:clamp(32px,4vw,48px)}
+.cta p{margin-top:14px;color:var(--soft);font-size:21px}
+.phone{background:var(--card);color:var(--ink);border-radius:22px;padding:28px;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(232,85,42,.12)}
+.phone .lab{color:var(--soft);font-size:18px}
+.phone .num{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:6px 0 18px;white-space:nowrap}
+.phone .num .blank{font-size:24px;white-space:normal}
+.phone .row{display:flex;flex-wrap:wrap;gap:12px}
+#wa{box-shadow:0 0 0 6px rgba(232,85,42,.16),0 8px 24px rgba(232,85,42,.45)}
+.phone .btn.alt{color:#12172b}
+@media(max-width:760px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cta" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>¿Hablamos? 15 minutos, en tu negocio, gratis.</h2>
+      <p>Mándanos un WhatsApp y te decimos qué día pasamos.</p>
+    </div>
+    <div class="phone">
+      <div class="lab">WhatsApp</div>
+      <div class="num" id="num"><span class="blank">tu número aquí</span></div>
+      <div class="row">
+        <a class="btn main" id="wa" href="#contacto">Pulsa aquí para escribirnos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--soft);font-size:17px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <span>Chloe y Angel, Sant Andreu de Llavaneres</span>
+    <span>Atendemos en català y en castellano</span>
+  </div>
+</footer>
+
+<script>
+{
+  // Pon aquí el número con prefijo, sin espacios. Ejemplo: "34600111222"
+  const TEL = "34635164315";
+  if (TEL) {
+    const pretty = "+" + TEL.slice(0,2) + " " + TEL.slice(2).replace(/(\d{3})(?=\d)/g, "$1 ");
+    document.getElementById("num").textContent = pretty;
+    const wa = document.getElementById("wa");
+    wa.href = "https://wa.me/" + TEL + "?text=" + encodeURIComponent("Buenas Chloe, me gustaría que pasarais por mi negocio. ¿Qué servicio me recomendarías?");
+  }
+}
+</script>
+</body>
+</html>
